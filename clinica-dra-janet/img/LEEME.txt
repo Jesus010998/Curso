@@ -1,0 +1,26 @@
+IMAGENES DE LA PAGINA  (todas son .jpg)
+=======================================
+Para cambiar una imagen: guarde su foto con EXACTAMENTE el mismo nombre, en la misma carpeta, y reemplace la anterior.
+Si una foto no existe, la pagina muestra la ilustracion .svg del mismo nombre (se dejaron como respaldo).
+Medida recomendada: 4:3 (por ejemplo 1200 x 900 px) para assets/img; 16:9 aprox. para servicios y casos.
+
+INICIO / NOSOTROS            carpeta: assets/img/
+  logo.jpg            logotipo (arriba a la izquierda)
+  hero.jpg            imagen grande de la portada
+  dra.jpg             foto de la doctora (Nosotros y ficha)
+  recepcion.jpg       Nuestra clinica: interior / recepcion
+  consultorio.jpg     Nuestra clinica: consultorio
+  equipo.jpg          Nuestra clinica: equipo
+  instalaciones.jpg   Nuestra clinica: instalaciones
+  operatoria.jpg      ilustracion de operatoria dental (reservada)
+
+SERVICIOS Y PROCEDIMIENTOS   carpeta: img/servicios/
+  rehabilitacion-completa.jpg   implantes-dentales.jpg      estetica-dental.jpg
+  limpieza-dental.jpg           blanqueamiento-dental.jpg   resinas-premium.jpg
+  resinas-dentales.jpg          implante-individual.jpg     puente-sobre-implantes.jpg
+  regeneracion-osea.jpg         carillas-porcelana.jpg      blanqueamiento-led.jpg
+  diseno-sonrisa-digital.jpg    contorneado-dental.jpg
+  (imagen1.jpg e imagen2.jpg no se usan en la pagina)
+
+CASOS CLINICOS               carpeta: img/casos/
+  caso-01-fase-1.jpg ... caso-05-fase-3.jpg   (5 casos x 3 fases: antes, proceso, despues)
